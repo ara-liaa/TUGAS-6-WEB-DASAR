@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<!-- by
+Nama: NUR AZRA MAULIDA
+NPM: 202433500404
+KELAS: R3H
+TUGAS PERT 6 WEB DASAR
+ -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unindra | Biodata Mahasiswa</title>
+    <style>
+        body{
+            font-family: 'Times New Roman', Times, serif;
+            background-color: white;
+            color: black;
+            margin: 50px;
+        }
+        .header{
+            display: flex; 
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            margin-bottom: 10px;
+        }
+        .header img {
+            position: absolute;
+            left: 0;
+            width: 100px;
+            height: auto;
+        }
+        .header-text {
+            text-align: center;
+            line-height: 0.5;
+        }
+
+        .hr{
+            border: 5px solid black;
+            size: 10px;
+            font-weight: 10px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+        .form-container{
+            width: 500px;
+            margin: 0 auto;
+            border-collapse: collapse;
+            position: relative;
+            padding-bottom: 60px;
+        }
+        .form-container h3 {
+            text-align: center;
+            font-size: 18px;
+        }
+       table{
+        width: 100%;
+        border: none;
+       } 
+
+       td {
+        padding: 5px;
+        vertical-align: top;
+       }
+
+       input [type="text"],
+       input [type="date"],
+       input [type="email"],
+
+       textarea {
+        width: 100%;
+        padding: 4px;
+        box-sizing: border-box;
+        border: 1px solid gray;
+        font-family: inherit;
+       }
+       textarea {
+        height: 80px;
+        resize: none;
+       }
+       .buttons {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+       }
+       button {
+        background-color: white;
+        border: 1px solid gray;
+        padding: 5px 15px;
+        cursor: pointer;
+       }
+       button:hover {
+        background-color: #f0f0f0;
+       }
+  </style>
+</head>
+<body>
+<div class="header">
+    <img src="logo-unindra.png" alt="LOGO-UNINDRA">
+    <div class="header-text">
+        <h2> <b>UNIVERSITAS INDRAPRASTA PGRI</b></h2>
+        <h2> (UNINDRA)</h2><br>
+        <p><i>Jl. Nangka No.58 Tanjung Barat - Jaksel</i></p>
+    </div>
+</div>
+
+<hr > <!-- line -->
+
+<div class="form-container">
+    <h3>BIODATA MAHASISWA</h3>
+    <form>
+        <table>
+            <tr>
+                <td width="150">NAMA</td>
+                <td width="10">:</td>
+                <td> <input type="text" name="nama"></td>
+            </tr>
+            <tr>
+                <td>ALAMAT</td>
+                <td>:</td>
+                <td><textarea name="alamat"></textarea></td>
+            </tr>
+            <tr> 
+                <td>TANGGAL LAHIR</td>
+                <td>:</td>
+                <td><input type="date" name="tgl"></td>
+            </tr>
+            <tr>
+                <td>TELP</td>
+                <td>:</td>
+                <td><input type="text" name="telp"></td>
+            </tr>
+            <tr>
+                <td>EMAIL</td>
+                <td>:</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+        </table>
+        <div class="buttons">
+            <button type="sumbit">SIMPAN</button>
+            <button type="reset">BATAL</button>
+        </div>
+    </form>
+</div>
+</body>
+</html>
